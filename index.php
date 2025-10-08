@@ -11,7 +11,7 @@
     <form  action="upload.php" method="post" enctype="multipart/form-data">
         Upload Here:
         <input type="file" name="datafile" id="datafile">
-        <input type="button" value="Upload">
+        <input type="submit" value="Upload">
     </form>
 </body>
 </html>
